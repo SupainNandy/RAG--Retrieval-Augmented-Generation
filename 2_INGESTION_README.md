@@ -1,4 +1,4 @@
-# The Ultimate Guide to the Ingestion Pipeline 🚀
+# The Ultimate Guide to the Ingestion Pipeline 
 
 > **Explained so simply that even a 5-year-old can understand it!**     
 > 

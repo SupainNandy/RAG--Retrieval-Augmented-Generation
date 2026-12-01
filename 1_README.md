@@ -5,7 +5,7 @@
 ---
 
 ![RAG Architecture Overview](images/image-8.png)
-
+ 
 ---
 
 ## 📚 Complete Learning Roadmap (Read in Sequence: 1 ➡️ 7)
